@@ -1,7 +1,24 @@
 # Travel Guide
-An End to End transportation booking platform
+An End to End transport booking platform
 ## Napkin Diagram
 ![Napkin diagram](https://github.com/airavata-courses/Envy/blob/develop_search_service/napkin_dia.png)
 ## Architecture Diagram
 ![Architecture diagram](https://github.com/airavata-courses/Envy/blob/master/architecture.png)
+
+## Steps to set up environment for micro service
+### UI setup
+* Add environment variable NPM_HOME and set path to ${NPM_HOME}/bin
+* git clone git@github.com:airavata-courses/Envy.git
+* cd ./Envy
+* git checkout develop_UI
+* * npm install
+* * npm start
+* If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
+### Login-Signup Back-End Service setup
+* git clone git@github.com:airavata-courses/Envy.git
+* cd ./Envy
+* git checkout develop_login/signup_service
+* * npm install
+* * node index.js
+* If you face any issues with installation, please delete the node_modules folder and try npm install and then node index.js
 
