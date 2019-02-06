@@ -10,7 +10,7 @@ An End to End transport booking platform
 * Add environment variable NPM_HOME and set path to ${NPM_HOME}/bin
 * git clone git@github.com:airavata-courses/Envy.git
 * cd ./Envy
-* git checkout develop_UI
+* git checkout develop_UI and goto folder Login-Signup
 * * npm install
 * * npm start
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
