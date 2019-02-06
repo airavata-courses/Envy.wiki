@@ -14,7 +14,7 @@ An End to End transport booking platform
 * * npm install
 * * npm start
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
-### Login-Signup Back-End Service setup
+### Login-Signup backend service setup
 * git clone git@github.com:airavata-courses/Envy.git
 * cd ./Envy
 * git checkout develop_login/signup_service
