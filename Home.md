@@ -24,6 +24,7 @@ An End to End transport booking platform
 
 ### Search Service(Java) setup
 * git clone git@github.com:airavata-courses/Envy.git
+* git checkout develop_java_temp
 * cd starter_envy
 * mvn install
 * mvn spring-boot:run - To start the Java Service
