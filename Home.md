@@ -22,3 +22,9 @@ An End to End transport booking platform
 * * node index.js
 * If you face any issues with installation, please delete the node_modules folder and try npm install and then node index.js
 
+### Search Service(Java) setup
+* git clone git@github.com:airavata-courses/Envy.git
+* cd starter_envy
+* mvn install
+* mvn spring-boot:run - To start the Java Service
+
