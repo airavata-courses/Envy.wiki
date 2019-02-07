@@ -19,9 +19,9 @@ Install Java 8 and set JAVA_HOME environment variable
 Install Maven by following: 
 https://maven.apache.org/install.html
 ### Python Setup
-Install Django by referring:
+* Install Django by referring:
 https://docs.djangoproject.com/en/2.1/topics/install/
-Install Django rest framework
+* Install Django rest framework
 
 ### Login-Signup backend service setup
 * git clone git@github.com:airavata-courses/Envy.git
