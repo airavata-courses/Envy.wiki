@@ -29,3 +29,10 @@ An End to End transport booking platform
 * mvn install
 * mvn spring-boot:run - To start the Java Service
 
+### Cheapest Fare(Python) setup
+* git clone git@github.com:airavata-courses/Envy.git
+* git checkout develop_Cheapest_Service
+* cd Pythonstarter
+* python manage.py makemigrations
+* python manage.py migrate
+* python manage.py runserver - To start Python service
