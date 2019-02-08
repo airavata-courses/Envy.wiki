@@ -18,6 +18,7 @@ An End to End transport booking platform
 ### Postgres DB setup
 * Install postgres 10.X version.
 * Run [DB creation and initialization](https://github.com/airavata-courses/Envy/blob/develop_java_temp/airport_index.sql)
+* In postgres command line run the above sql file `\i <airport_index.sql>`
 
 
 ### Java Setup
