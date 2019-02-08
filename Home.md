@@ -29,9 +29,20 @@ https://maven.apache.org/install.html
 * Install Django by referring:
 https://docs.djangoproject.com/en/2.1/topics/install/
 * Install Python 2.7
-* Install Django rest framework using pip
+## Ubuntu-
+* You will have pip installed
+## Windows
+[Python and pip installation](https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation)
+## Mac
+[Python installtion](https://www.python.org/downloads/mac-osx/)
+[Pip Installation](curl https://bootstrap.pypa.io/get-pip.py > get-pip.py)
+[Get the pip](sudo python get-pip.py)
+Run the following commands 
+* pip install django
 * pip install django-cors-headers
-* If you get any module import errors please use "pip install {module_name}"
+* pip install psycopg2
+* pip install djangorestframework
+* pip install django-cors-headers
 
 ### Login-Signup backend service setup
 * git clone `git@github.com:airavata-courses/Envy.git`
