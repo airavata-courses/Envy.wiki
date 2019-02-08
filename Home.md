@@ -26,9 +26,9 @@ https://docs.djangoproject.com/en/2.1/topics/install/
 
 ## Mac and Windows
 [Python and pip installation](https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation)
+
 [Python installtion](https://www.python.org/downloads/mac-osx/)
-[Pip Installation](curl https://bootstrap.pypa.io/get-pip.py > get-pip.py)
-[Get the pip](sudo python get-pip.py)
+* Install PIP
 * Run the following commands 
 * pip install django
 * pip install psycopg2
