@@ -14,14 +14,24 @@ An End to End transport booking platform
 * * npm install
 * * npm start
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
+
+### Postgres DB setup
+* Install postgres 10.X version.
+* Run [DB creation and initialization](https://github.com/airavata-courses/Envy/blob/develop_java_temp/airport_index.sql)
+
+
 ### Java Setup
 Install Java 8 and set JAVA_HOME environment variable
 Install Maven by following: 
 https://maven.apache.org/install.html
+
 ### Python Setup
 * Install Django by referring:
 https://docs.djangoproject.com/en/2.1/topics/install/
-* Install Django rest framework
+* Install Python 2.7
+* Install Django rest framework using pip
+* pip install django-cors-headers
+* If you get any module import errors please use "pip install {module_name}"
 
 ### Login-Signup backend service setup
 * git clone git@github.com:airavata-courses/Envy.git
