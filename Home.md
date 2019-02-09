@@ -13,7 +13,8 @@ An End to End transport booking platform
 * `git clone https://github.com/airavata-courses/Envy && cd Envy`
 * `git checkout develop_UI && cd Login-Signup/`
 * * npm install
-* * npm start
+* * npm start for Linux/Mac
+* * npm run start-pc
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
 
 ### Login-Signup backend service setup
