@@ -50,3 +50,13 @@ An End to End transport booking platform
 * * pip install virtualenv
 * * Make sure you have the db ready before proceeding to the next step.
 * python manage.py runserver - To start Python service
+
+### Expected working Services 
+* Login/Signup service
+* * After signing up, you can check the user_travel for your details.
+* Search for the flights and cabs
+* * In the 2nd UI page after logging in, go to google maps, select any location
+* * Address format `<Door number, Street, City,><State Zip code>`
+* * Please have some patience after this step as we are requesting data from 3 different un-reliable public api's and a few may generate invalid response which by the way we are handling it.
+* Display cheapest results.
+* * There will be at least one cheapest itenary displayed on this screen with the carrier name and the fare too.
