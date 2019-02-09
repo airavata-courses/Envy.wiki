@@ -43,6 +43,7 @@ An End to End transport booking platform
 * * `mvn spring-boot:run` - To start the Java Service
 
 ### Cheapest Fare(Python) setup
+* Please install python 2.7 from https://www.python.org/downloads/release/python-2713/
 * `git clone https://github.com/airavata-courses/Envy && cd Envy/`
 * `git checkout develop_Cheapest_Service && cd Pythonstarter`
 * Install pip
@@ -50,6 +51,7 @@ An End to End transport booking platform
 * * pip install psycopg2
 * * pip install django-cors-headers
 * * pip install virtualenv
+* * pip install djangorestframework
 * * virtualenv venv
 * * Make sure you have the db ready before proceeding to the next step.
 * `python manage.py runserver` - To start Python service
