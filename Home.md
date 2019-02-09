@@ -13,7 +13,6 @@ An End to End transport booking platform
 * `git clone https://github.com/airavata-courses/Envy && cd Envy`
 * `git checkout develop_UI && cd Login-Signup/`
 * * npm install
-* * Open package.json and replace line number 21 with `"start": "set PORT=3001 && react-scripts start",)`
 * * npm start
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
 
