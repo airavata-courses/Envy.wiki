@@ -10,7 +10,7 @@ An End to End transport booking platform
 ### UI setup
 * install Node.js for npm tools
 * Add environment variable NPM_HOME and set path to ${NPM_HOME}/bin
-* git clone `git@github.com:airavata-courses/Envy.git` && cd Envy
+* git clone `https://github.com/airavata-courses/Envy` && cd Envy
 * git checkout develop_UI && cd Login-Signup/
 * * npm install
 * * Open package.json and replace line number 21 with `"start": "set PORT=3001 && react-scripts start",)`
@@ -18,7 +18,7 @@ An End to End transport booking platform
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
 
 ### Login-Signup backend service setup
-* git clone `git@github.com:airavata-courses/Envy.git` && cd Envy
+* git clone `https://github.com/airavata-courses/Envy` && cd Envy
 * git checkout develop_login/signup_service && cd travel\
 * * npm install
 * * node index.js
@@ -33,7 +33,7 @@ An End to End transport booking platform
 * From psql command line run file insert.sql  from davalop_java_temp branch `\i <path>\insert.sql`
 
 ### Search Service(Java) setup
-* git clone `git@github.com:airavata-courses/Envy.git` && cd Envy/
+* git clone `https://github.com/airavata-courses/Envy` && cd Envy/
 * git checkout develop_java_temp && cd starter_envy
 * * Install Java 8 and set JAVA_HOME environment variable
 * * Install maven from https://maven.apache.org/download.cgi
@@ -42,7 +42,7 @@ An End to End transport booking platform
 * * mvn spring-boot:run - To start the Java Service
 
 ### Cheapest Fare(Python) setup
-* git clone `git@github.com:airavata-courses/Envy.git` && cd Envy/
+* git clone `https://github.com/airavata-courses/Envy` && cd Envy/
 * git checkout develop_Cheapest_Service && cd Pythonstarter
 * Install pip
 * * pip install django
