@@ -27,7 +27,7 @@ An End to End transport booking platform
 ### Database Setup
 * Download [Postgres](https://www.postgresql.org/download/)
 * Install Postgres 10.x
-* Set PATH variable to something like this `C:\Program Files\PostgreSQL\10\bin` 
+* Set PATH variable to where you have installed PostgreSQL which would look something like this `C:\Program Files\PostgreSQL\10\bin` 
 * Go to command prompt and type `psql -U postgres -h localhost -W`
 * Execute commands one by one from initializer.sql file from develop_java_temp branch
 * From psql command line run file insert.sql  from develop_java_temp branch `\i <path>\insert.sql` in "api" database.
