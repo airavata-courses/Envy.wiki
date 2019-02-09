@@ -49,6 +49,7 @@ An End to End transport booking platform
 * * pip install psycopg2
 * * pip install django-cors-headers
 * * pip install virtualenv
+* * virtualenv venv
 * * Make sure you have the db ready before proceeding to the next step.
 * python manage.py runserver - To start Python service
 
