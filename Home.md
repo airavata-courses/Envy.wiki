@@ -18,8 +18,8 @@ An End to End transport booking platform
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
 
 ### Login-Signup backend service setup
-* git clone `https://github.com/airavata-courses/Envy` && cd Envy
-* git checkout develop_login/signup_service && cd travel\
+* `git clone https://github.com/airavata-courses/Envy && cd Envy`
+* `git checkout develop_login/signup_service && cd travel/`
 * * npm install
 * * node index.js
 * If you face any issues with installation, please delete the node_modules folder and try npm install and then node index.js
@@ -33,8 +33,8 @@ An End to End transport booking platform
 * From psql command line run file insert.sql  from davalop_java_temp branch `\i <path>\insert.sql`
 
 ### Search Service(Java) setup
-* git clone `https://github.com/airavata-courses/Envy` && cd Envy/
-* git checkout develop_java_temp && cd starter_envy
+* `git clone https://github.com/airavata-courses/Envy && cd Envy/`
+* `git checkout develop_java_temp && cd starter_envy`
 * * Install Java 8 and set JAVA_HOME environment variable
 * * Install maven from https://maven.apache.org/download.cgi
 * * Installation procedure https://maven.apache.org/guides/getting-started/windows-prerequisites.html
@@ -42,8 +42,8 @@ An End to End transport booking platform
 * * mvn spring-boot:run - To start the Java Service
 
 ### Cheapest Fare(Python) setup
-* git clone `https://github.com/airavata-courses/Envy` && cd Envy/
-* git checkout develop_Cheapest_Service && cd Pythonstarter
+* `git clone https://github.com/airavata-courses/Envy && cd Envy/`
+* `git checkout develop_Cheapest_Service && cd Pythonstarter`
 * Install pip
 * * pip install django
 * * pip install psycopg2
