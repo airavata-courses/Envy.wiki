@@ -54,9 +54,12 @@ An End to End transport booking platform
 * python manage.py runserver - To start Python service
 
 ### Expected working Services 
+#### Please note that our flights API sometimes returns invalid data although we are handling it there might still be issues we might not know of. In the next milestone we are planning to create a db of airports, flights, fares etc to make this application more responsive.
 * Login/Signup service
 * * After signing up, you can check the user_travel for your details.
 * Search for the flights and cabs
+* * rental cars will not work as we are working on requesting API.
+* * You might find that for some addresses you will receive an alert 'airport not found'. This is because we are searching for an airport in a 100 mile radius. In the next milestone we will add dynamically increasing the radius until we find an airport.
 * * In the 2nd UI page after logging in, go to google maps, select any location
 * * Address format `<Door number, Street, City,><State Zip code>`
 * * Please have some patience after this step as we are requesting data from 3 different un-reliable public api's and a few may generate invalid response which by the way we are handling it.
