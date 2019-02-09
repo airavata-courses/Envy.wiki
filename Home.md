@@ -25,6 +25,7 @@ An End to End transport booking platform
 * If you face any issues with installation, please delete the node_modules folder and try npm install and then node index.js
 
 ### Database Setup
+* Download [Postgres](https://www.postgresql.org/download/)
 * Install Postgres 10.x
 * Set PATH variable to something like this `C:\Program Files\PostgreSQL\10\bin` 
 * psql -U postgres -h localhost -W
