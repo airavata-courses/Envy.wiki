@@ -55,7 +55,7 @@ An End to End transport booking platform
 * `python manage.py runserver` - To start Python service
 
 ### Expected working Services 
-#### Please note that our flights API sometimes returns invalid data although we are handling it there might still be issues we might not know of. In the next milestone we are planning to create a db of airports, flights, fares etc to make this application more responsive.
+#### Please note that our flights API(Public third party) sometimes returns invalid data although we are handling it there might still be issues we might not know of. In the next milestone we are planning to create a db of airports, flights, fares etc to make this application more responsive.
 * #### Login/Signup and trending search service
 * * After signing up, you can check the user_travel for your details.
 * * Currently, we do not have the feature to display the trending searches.
