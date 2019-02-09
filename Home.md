@@ -29,8 +29,8 @@ An End to End transport booking platform
 * Install Postgres 10.x
 * Set PATH variable to something like this `C:\Program Files\PostgreSQL\10\bin` 
 * psql -U postgres -h localhost -W
-* Execute commands from initializer.sql file from davalop_java_temp branch
-* From psql command line run file insert.sql  from davalop_java_temp branch `\i <path>\insert.sql`
+* Execute commands from initializer.sql file from develop_java_temp branch
+* From psql command line run file insert.sql  from develop_java_temp branch `\i <path>\insert.sql`
 
 ### Search Service(Java) setup
 * `git clone https://github.com/airavata-courses/Envy && cd Envy/`
