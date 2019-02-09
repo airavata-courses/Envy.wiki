@@ -12,16 +12,16 @@ An End to End transport booking platform
 * Add environment variable NPM_HOME and set path to ${NPM_HOME}/bin
 * `git clone https://github.com/airavata-courses/Envy && cd Envy`
 * `git checkout develop_UI && cd Login-Signup/`
-* * npm install
-* * npm start for Linux/Mac
-* * npm run start-pc
+* * `npm install`
+* * `npm start` for Linux/Mac
+* * `npm run start-pc` for windows
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
 
 ### Login-Signup backend service setup
 * `git clone https://github.com/airavata-courses/Envy && cd Envy`
 * `git checkout develop_login/signup_service && cd travel/`
-* * npm install
-* * node index.js
+* * `npm install`
+* * `node index.js` to start the server
 * If you face any issues with installation, please delete the node_modules folder and try npm install and then node index.js
 
 ### Database Setup
