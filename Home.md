@@ -10,8 +10,8 @@ An End to End transport booking platform
 ### UI setup
 * install Node.js for npm tools
 * Add environment variable NPM_HOME and set path to ${NPM_HOME}/bin
-* git clone `https://github.com/airavata-courses/Envy` && cd Envy
-* git checkout develop_UI && cd Login-Signup/
+* `git clone https://github.com/airavata-courses/Envy && cd Envy`
+* `git checkout develop_UI && cd Login-Signup/`
 * * npm install
 * * Open package.json and replace line number 21 with `"start": "set PORT=3001 && react-scripts start",)`
 * * npm start
