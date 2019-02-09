@@ -28,7 +28,7 @@ An End to End transport booking platform
 * Download [Postgres](https://www.postgresql.org/download/)
 * Install Postgres 10.x
 * Set PATH variable to something like this `C:\Program Files\PostgreSQL\10\bin` 
-* psql -U postgres -h localhost -W
+* Go to command prompt and type `psql -U postgres -h localhost -W`
 * Execute commands from initializer.sql file from develop_java_temp branch
 * From psql command line run file insert.sql  from develop_java_temp branch `\i <path>\insert.sql`
 
@@ -39,7 +39,8 @@ An End to End transport booking platform
 * * Install maven from https://maven.apache.org/download.cgi
 * * Installation procedure https://maven.apache.org/guides/getting-started/windows-prerequisites.html
 * * Make sure you have the db ready before proceeding to the next step.
-* * mvn spring-boot:run - To start the Java Service
+* * `mvn install`
+* * `mvn spring-boot:run` - To start the Java Service
 
 ### Cheapest Fare(Python) setup
 * `git clone https://github.com/airavata-courses/Envy && cd Envy/`
@@ -51,7 +52,7 @@ An End to End transport booking platform
 * * pip install virtualenv
 * * virtualenv venv
 * * Make sure you have the db ready before proceeding to the next step.
-* python manage.py runserver - To start Python service
+* `python manage.py runserver` - To start Python service
 
 ### Expected working Services 
 #### Please note that our flights API sometimes returns invalid data although we are handling it there might still be issues we might not know of. In the next milestone we are planning to create a db of airports, flights, fares etc to make this application more responsive.
