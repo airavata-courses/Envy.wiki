@@ -29,7 +29,7 @@ An End to End transport booking platform
 ### Database Setup
 * Download [Postgres](https://www.postgresql.org/download/)
 * Install Postgres 10.x
-# For Linux -
+* For Linux -
 * Debian Flavour - 
 * Follow the instructions mentioned in [this link](https://www.postgresql.org/download/linux/ubuntu/)
 * KDE Flavour-
