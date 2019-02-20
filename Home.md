@@ -10,6 +10,7 @@ An End to End transport booking platform
 ### UI setup
 * install Node.js for npm tools
 * Add environment variable NPM_HOME and set path to ${NPM_HOME}/bin
+* Create folder UI and clone the below repo inside UI
 * `git clone https://github.com/airavata-courses/Envy && cd Envy`
 * `git checkout develop_UI && cd Login-Signup/`
 * * `npm install`
@@ -18,6 +19,7 @@ An End to End transport booking platform
 * If you face any issues with installation, please delete the node_modules folder and try npm install then npm start.
 
 ### Login-Signup backend service setup
+* Create folder login_backend and clone the below repo inside login_backend
 * `git clone https://github.com/airavata-courses/Envy && cd Envy`
 * `git checkout develop_login/signup_service && cd travel/`
 * * `npm install`
@@ -33,6 +35,7 @@ An End to End transport booking platform
 * From psql command line run file insert.sql  from develop_java_temp branch `\i <path>\insert.sql` in "api" database.
 
 ### Search Service(Java) setup
+* Create folder java_service and clone the below repo inside java_service
 * `git clone https://github.com/airavata-courses/Envy && cd Envy/`
 * `git checkout develop_java_temp && cd starter_envy`
 * * Install Java 8 and set JAVA_HOME environment variable
@@ -44,6 +47,7 @@ An End to End transport booking platform
 
 ### Cheapest Fare(Python) setup
 * Please install python 2.7 from https://www.python.org/downloads/release/python-2713/
+* Create python_service and clone the below repo inside python_service
 * `git clone https://github.com/airavata-courses/Envy && cd Envy/`
 * `git checkout develop_Cheapest_Service && cd Pythonstarter`
 * Install pip
