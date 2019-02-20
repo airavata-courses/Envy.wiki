@@ -30,10 +30,8 @@ An End to End transport booking platform
 * Download [Postgres](https://www.postgresql.org/download/)
 * Install Postgres 10.x
 * For Linux -
-* Debian Flavour - 
-* Follow the instructions mentioned in [this link](https://www.postgresql.org/download/linux/ubuntu/)
-* KDE Flavour-
-* Follow instructions mentioned in [this link](http://postgresguide.com/setup/install.html#for-linux)
+* * Debian Flavour - Follow the instructions mentioned in https://www.postgresql.org/download/linux/ubuntu/
+* * KDE Flavour- Follow instructions mentioned in http://postgresguide.com/setup/install.html#for-linux
 * Set PATH variable to where you have installed PostgreSQL which would look something like this `C:\Program Files\PostgreSQL\10\bin` 
 * Go to command prompt and type `psql -U postgres -h localhost -W`
 * Execute commands one by one from initializer.sql file from develop_java_temp branch
@@ -66,15 +64,15 @@ An End to End transport booking platform
 * `python manage.py runserver` - To start Python service
 
 ### Expected working Services 
-#### Please note that our flights API(public third party) sometimes returns invalid data although we are handling it there might still be issues we might not know off. In the next milestone we are planning to create a db of airports, flights, fares etc to make this application more responsive.
+#### Please note that our flights API(public third party) sometimes returns invalid data although we are handling it there might still be issues we might not know off. In the next milestone, we are planning to create a DB of airports, flights, fares etc to make this application more responsive.
 * #### Login/Signup and trending search service
 * * After signing up, you can check the user_travel for your details.
 * * Currently, we do not have the feature to display the trending searches.
 * #### Search for the flights and cabs
 * * rental cars will not work as we are working on requesting API.
-* * You might find that for some addresses you will receive an alert 'airport not found'. This is because we are searching for an airport in a 100 mile radius. In the next milestone we will add dynamically increasing the radius until we find an airport.
+* * You might find that for some addresses you will receive an alert 'airport not found'. This is because we are searching for an airport in a 100-mile radius. In the next milestone, we will add dynamically increasing the radius until we find an airport.
 * * In the 2nd UI page after logging in, go to google maps, select any location
 * * Address format `<Door number, Street, City,><State Zip code>`
-* * Please have some patience after this step as we are requesting data from 3 different un-reliable public api's and a few may generate invalid response which by the way we are handling it.
+* * Please have some patience after this step as we are requesting data from 3 different un-reliable public API's and a few may generate an invalid response which by the way we are handling it.
 * #### Display cheapest results.
-* * There will be at least one cheapest itenary displayed on this screen with the carrier name and the fare too.
+* * There will be at least one cheapest itinerary displayed on this screen with the carrier name and the fare too.
