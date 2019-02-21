@@ -66,7 +66,7 @@ An End to End transport booking platform
 ### Expected working Services 
 #### Please note that our flights API(public third party) sometimes returns invalid data although we are handling it there might still be issues we might not know off. In the next milestone, we are planning to create a DB of airports, flights, fares etc to make this application more responsive.
 * #### Login/Signup and trending search service
-* * After signing up, you can check the user_travel for your details.
+* * After signing up, you can check the user_travel table in the 'API' DB for your details.
 * * Currently, we do not have the feature to display the trending searches.
 * #### Search for the flights and cabs
 * * rental cars will not work as we are working on requesting API.
