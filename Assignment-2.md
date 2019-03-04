@@ -1,3 +1,12 @@
+## Travel Guide
+* The application takes in just the source address i.e. your home address and the destination address i.e. not the airport but your last endpoint of the travel (hotel, university etc)
+* You will be displayed
+* * source address to nearest source airport (Uber)
+* * nearest source airport to nearest airport from the destination (Flight)
+* * destination airport to the destination address (Uber)
+* As an end result you will be displayed the cheapest option on the top and if available alternate options below.
+* This web app is an effort to automate the process of getting from one place from another with put having to visit multiple sites to do so.
+
 ## Architecture Diagram
 ![](https://github.com/airavata-courses/Envy/blob/master/Architecture_modified.png)
 
