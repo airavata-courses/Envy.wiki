@@ -20,7 +20,8 @@ When an application starts, the services are registered to Consul.
 
 ## Continuous Integration and Deployment
 * You can access Jenkins at 149.165.168.73:8080/
-* Make a dummy commit in develop_release-branch in any of the 4 folders (Login-Signup, Pythonstarter, envy-starter, travel)
+* Make a dummy commit in develop-release-branch in any of the 4 folders (Login-Signup, Pythonstarter, envy-starter, travel)
+* Currently it takes some time to build and deploy all the services.
 
 
 ## Test cases to verify
