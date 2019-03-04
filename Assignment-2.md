@@ -24,7 +24,7 @@ When an application starts, the services are registered to Consul.
 
 
 ## Test cases to verify
-You can access the application at 149.165.170.100 
+You can access the application at 149.165.170.100:3001/
 * User Signup: User should be able to signup and move on the search page.
 * User login: User should be able to login the application.
 * Search Page: The user should enter the address in this format <Door number, Street, City,><State Zip code>
