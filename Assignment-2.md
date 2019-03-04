@@ -21,13 +21,13 @@ When an application starts, the services are registered to Consul.
 ## Continuous Integration and Deployment
 * You can access Jenkins at 149.165.168.73:8080/
 * Make a dummy commit in develop-release-branch in any of the 4 folders (Login-Signup, Pythonstarter, envy-starter, travel)
-* Currently it takes some time to build and deploy all the services approximately 5 minutes to build each services.
+* Currently it takes some time to build and deploy all the services approximately 5 minutes to build each service.
 
 
 ## Test cases to verify
-You can access the application at 149.165.170.100:3001/
+You can access the application at http://149.165.168.73:3001
 * User Signup: User should be able to signup and move on the search page.
-* User login: User should be able to login the application.
+* User login: User should be able to log in the application.
 * Search Page: The user should enter the address in this format <Door number, Street, City,><State Zip code>
 * * Please have some patience after this step as we are requesting data from 3 different un-reliable public API's and a few may generate an invalid response which by the way we are handling it. Please do not press submit multiple times as that may result in sending multiple requests.
 * * Enter date in a specified (YYYY-MM-DD) manner.
