@@ -28,7 +28,7 @@ You can access the application at 149.165.170.100:3001/
 * User Signup: User should be able to signup and move on the search page.
 * User login: User should be able to login the application.
 * Search Page: The user should enter the address in this format <Door number, Street, City,><State Zip code>
-* * Please have some patience after this step as we are requesting data from 3 different un-reliable public API's and a few may generate an invalid response which by the way we are handling it.
+* * Please have some patience after this step as we are requesting data from 3 different un-reliable public API's and a few may generate an invalid response which by the way we are handling it. Please do not press submit multiple times as that may result in sending multiple requests.
 * * Enter date in a specified (YYYY-MM-DD) manner.
 * Display cheapest search page: This page will automatically load after searching for the cheapest trip. 
 
