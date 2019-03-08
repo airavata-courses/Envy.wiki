@@ -44,3 +44,4 @@ You can access the application at http://149.165.168.73:3001
 
 ## Known issues
 * When display cheapest fare is refreshed, you might get an error. We are trying to fix it.
+* The date returned is not correct, the API is sending us the wrong data. We have scrapped Expedia website to give us more reliable results and will add it in the next assignment.
