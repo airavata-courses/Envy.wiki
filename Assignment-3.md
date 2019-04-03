@@ -5,7 +5,7 @@
 * * nearest source airport to nearest airport from the destination (Flight)
 * * destination airport to the destination address (Uber)
 * As an end result you will be displayed the cheapest option on the top and if available alternate options below.
-* This web app is an effort to automate the process of getting from one place from another with put having to visit multiple sites to do so.
+* This web app is an effort to automate the process of getting from one place from another without having to visit multiple sites to do so.
 * You can access the website here: `http://149.165.170.230:30002/`
 
 ## Milestones and features
@@ -36,7 +36,7 @@
 |         6000  | 9478   |    10340  |    2381 |    10575 |    3024 |
 |         9000  |  3464 | 3575 |    4714 |    6071 |    7851 |
 
-* We could mainly see 'connection reset' errors in most of our logs due to which the throughputs a low for some of the services even when the replicas were increased.
+* We could mainly see 'connection reset' errors in most of our logs due to which the throughputs are low for some of the services even when the replicas were increased.
 * Another reason was most of the services were dependent on at least 2 other services which were the bottleneck in our case.
 * The database access also caused a lot of throughputs hindering as all of our services to need to access the database for each user request.
 * We can solve a few of these requests by making the services more decoupled from each other and reducing the database access by storing as much in the cache as possible. Another option for long running process is to run asynchronously without blocking other functions. 
