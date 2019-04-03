@@ -18,7 +18,7 @@
 7. Developed a new microservice to return the nearest airport from a given location.
 
 ## Kubernetes
-![](https://github.com/airavata-courses/Envy/blob/develop_search/Untitled%20Diagram.png)
+![](https://github.com/airavata-courses/Envy/blob/develop_search/Arch.png)
 ## JMeter testing results
 **The throughput/minute for 3 replicas**
 
