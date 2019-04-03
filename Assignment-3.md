@@ -33,4 +33,21 @@
 |         6000  | 9478   |    10340  |    2381 |    10575 |    3024 |
 |         9000  |  3464 | 3575 |    4714 |    6071 |    7851 |
 
+* We could mainly see 'connection reset' errors in most of our logs due to which the throughputs a low for some of the services even when the replicas were increased.
+* Another reason was most of the services were dependent on at least 2 other services which were the bottleneck in our case.
+* The database access also caused a lot of throughputs hindering as all of our services to need to access the database for each user request.
+* We can solve a few of these requests by making the services more decoupled from each other and reducing the database access by storing as much in the cache as possible. Another option for long running process is to run asynchronously without blocking other functions. 
+
+## Issues faced during this milestone.
+* Building docker image didn't take as much time but understanding kubernetes and the architecture took some time.
+* We use 2 public 'unreliable API's' i.e. for getting flights and getting the nearest airports from the current location. During load testing, the nearest airports public API stopped responding. 
+* We had no other choice but to develop a new micro service to return the nearest airport for a given location. 
+* We now only have one public API which when fails, we generate random output to compensate. 
+
+## Jenkins
+* Jenkins URL `http://149.165.168.73:8080/`
+* Login/Signup service and Airports service are on node-backend-docker branch `http://149.165.168.73:8080/job/piplineNode/`
+* UI is on ui-docker branch `http://149.165.168.73:8080/job/Pipleline2/`
+* Search service is on java-docker branch `http://149.165.168.73:8080/job/pipleineJava/`
+* Display cheapest service is on python-docker branch `http://149.165.168.73:8080/job/piplinepython/`.
 
