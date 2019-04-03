@@ -53,25 +53,37 @@
 * Display cheapest service is on python-docker branch `http://149.165.168.73:8080/job/piplinepython/`.
 
 ## JMeter Screenshots of the graphs
-**The graph for 3 replicas and 3000 requests**
+### The graph for 3 replicas and 3000 requests
 
 ![](https://github.com/airavata-courses/Envy/blob/java-docker/search_3000.png)
+
 ![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/Login_3000.png)
+
 ![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/airport_3000.png)
 
-**The graph for 3 replicas and 6000 requests**
-
+### The graph for 3 replicas and 6000 requests
 ![](https://github.com/airavata-courses/Envy/blob/ui-docker/ui_6000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/airport_6000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/login_6000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/java-docker/sarch_6000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/python-docker/display_6000.jpeg)
 
-**The graph for 3 replicas and 9000 requests**
-
+### The graph for 3 replicas and 9000 requests
 ![](https://github.com/airavata-courses/Envy/blob/ui-docker/ui_9000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/airport_9000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/login_9000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/java-docker/search_9000.jpeg)
+
 ![](https://github.com/airavata-courses/Envy/blob/python-docker/display_9000.jpeg)
+
+### The graph for 5 replicas and 9000 requests
+![]()
+![]()
 
