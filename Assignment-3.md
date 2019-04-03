@@ -83,7 +83,35 @@
 
 ![](https://github.com/airavata-courses/Envy/blob/python-docker/display_9000.jpeg)
 
-### The graph for 5 replicas and 9000 requests
-![]()
-![]()
+### The graph for 5 replicas and 3000 requests
+![](https://github.com/airavata-courses/Envy/blob/ui-docker/ui_3000_5.jpeg)
 
+![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/airport_3000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/login_3000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/java-docker/search_3000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/python-docker/display_3000_5.jpeg)
+
+### The graph for 5 replicas and 6000 requests
+![](https://github.com/airavata-courses/Envy/blob/ui-docker/ui_6000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/airport_6000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/login_6000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/java-docker/search_6000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/python-docker/display_6000_5.jpeg)
+
+### The graph for 5 replicas and 9000 requests
+![](https://github.com/airavata-courses/Envy/blob/ui-docker/ui_9000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/airport_9000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/node-backend-docker/login_9000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/java-docker/search_9000_5.jpeg)
+
+![](https://github.com/airavata-courses/Envy/blob/python-docker/display_9000_5.jpeg)
