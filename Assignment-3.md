@@ -46,6 +46,7 @@
 * We use 2 public 'unreliable API's' i.e. for getting flights and getting the nearest airports from the current location. During load testing, the nearest airports public API stopped responding. 
 * We had no other choice but to develop a new micro service to return the nearest airport for a given location. 
 * We now only have one public API which when fails, we generate random output to compensate. 
+* We were facing issues with using dockers along with the exiting consul from previous milestone for Service Registry. Therefore, We removed Consul and used Dockerhub for Service Registry.
 
 ## Jenkins
 * Jenkins URL `http://149.165.168.73:8080/`
