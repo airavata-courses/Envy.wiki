@@ -16,5 +16,21 @@
 6. Added a loading animation on all the web pages.
 7. Developed a new microservice to return the nearest airport from a given location.
 
+## JMeter testing results
+**The throughput/minute for 3 replicas**
+
+|   Requests	|  UI |  Login API	|   Search API	|   Airports API	|   Display API	|
+|:--:	|:---:	|:---:	|:---:	|:---:	|:---:	|
+|         3000   | 7549  |    7254 |  1772   |    7586 |    1812 |
+|         6000  | 9472   |    9846  |    2917 |    10728 |    10818 |
+|         9000  |  1040 | 8797 |    1091 |    7849 |    20676 |
+
+**The throughput/minute for 5 replicas**
+
+|   Requests	|  UI |  Login API	|   Search API	|   Airports API	|   Display API	|
+|:--:	|:---:	|:---:	|:---:	|:---:	|:---:	|
+|         3000   | 5159  |    6259 |  4303   |    6685 |    6807 |
+|         6000  | 9478   |    10340  |    2381 |    10575 |    3024 |
+|         9000  |  3464 | 3575 |    4714 |    6071 |    7851 |
 
 
