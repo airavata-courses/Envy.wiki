@@ -6,6 +6,7 @@
 * * destination airport to the destination address (Uber)
 * As an end result you will be displayed the cheapest option on the top and if available alternate options below.
 * This web app is an effort to automate the process of getting from one place from another with put having to visit multiple sites to do so.
+* You can access the website here: `http://149.165.170.230:30002/`
 
 ## Milestones and features
 1. Dockerize the services.
