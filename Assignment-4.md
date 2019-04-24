@@ -20,6 +20,7 @@
 * We've set up a High Availablity Proxy application on an instance of IU and TACC.
 * * TACC URL `http://129.114.16.176:30002/`
 * * IU URL `http://149.165.170.230:30002/`
+* * HA-Proxy Stats `http://149.165.171.47/haproxy?stats`
 
 ## Challenges faced
 * Cors issue when added HA-Proxy to the architecture.
