@@ -1,5 +1,6 @@
 # Travel-Guide
 * This web app is an effort to automate the process of getting from one place from another without having to visit multiple sites to do so.
+* You can access the website here [Travel-Guide](http://js-171-47.jetstream-cloud.org)
 ## Architecture Diagram
 
 ## New Features and improvements
@@ -13,6 +14,12 @@
 * Used HA-Proxy on IU and TACC.
 * Setup Blue-Green deployment on Kubernetes for IU and TACC.
 * Setup CI/CD to build and deploy Blue-Green Branches for each microservice.
+
+## Detailed Information
+* We used OpenID connect protocol for Authentication. We used the Google OAuth2 for authentication. 
+* We've set up a High Availablity Proxy application on an instance of IU and TACC.
+* * TACC URL `http://129.114.16.176:30002/`
+* * IU URL `http://149.165.170.230:30002/`
 
 ## Challenges faced
 * Cors issue when added HA-Proxy to the architecture.
