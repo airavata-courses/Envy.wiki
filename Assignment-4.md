@@ -1,7 +1,9 @@
 # Travel-Guide
 * This web app is an effort to automate the process of getting from one place from another without having to visit multiple sites to do so.
 * You can access the website here [Travel-Guide](http://js-171-47.jetstream-cloud.org)
+
 ## Architecture Diagram
+![Architecture diagram](https://github.com/airavata-courses/Envy/blob/master/Architecture%20(3).png)
 
 ## New Features and improvements
 * Re-designed website with session management and intuitive alerts.
