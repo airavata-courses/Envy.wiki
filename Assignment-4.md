@@ -22,6 +22,11 @@
 * * IU URL `http://149.165.170.230:30002/`
 * * HA-Proxy Stats `http://149.165.171.47/haproxy?stats`
 
+## Test for services
+* Nearest Airport Service [Click here](http://149.165.171.47:30045/findAirports?latitude=19.9990867&longitude=-78.2417834&state=PA)
+* Search Service [Click here](http://149.165.171.47:30025/getAirport?origin=Bloomington&destination=Chicago&date=2019-05-12&search_id=1122318)
+* Display Service [Click here](http://149.165.171.47:30035/getiternary/?search_id=1122318)
+
 ## Challenges faced
 * Cors issue when added HA-Proxy to the architecture.
 * Manage session in React.
