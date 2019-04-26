@@ -23,6 +23,33 @@
 * * TACC URL `http://129.114.16.176:30002/`
 * * IU URL `http://149.165.170.230:30002/`
 * * HA-Proxy Stats `http://149.165.171.47/haproxy?stats`
+### Blue-Green 
+* Each microservice has its own Blue deployment and Green deployment yaml file. 
+* Our Kubernetes cluster consists of 6 pods for each microservice i.e. 3 green pods and 3 blue pods. 
+* We have set up Jenkins pipeline for each variant i.e. blue and green of the microservices. 
+* The Jenkins pipeline will build and deploy whenever a new commit is pushed to any of the branches. Whenever a commit is made Jenkins will apply the latest deployment on the kubernetes master.
+* UI
+* * Blue Jenkins URL `http://149.165.168.73:8080/job/pipeline2-blue/`
+* * Green Jenkins URL `http://149.165.168.73:8080/job/pipeline2-green/`
+* Authentication Service and Airport service
+* * Blue Jenkins URL `http://149.165.168.73:8080/job/pipelineNode-blue/`
+* * Green Jenkins URL `http://149.165.168.73:8080/job/pipelineNode-green/`
+* Search service
+* * Blue Jenkins URL `http://149.165.168.73:8080/job/pipelineJava-blue/`
+* * Green Jenkins URL `http://149.165.168.73:8080/job/pipelineJava-green/`
+* Display Service
+* * Blue Jenkins URL `http://149.165.168.73:8080/job/pipelinePython-blue/`
+* * Green Jenkins URL `http://149.165.168.73:8080/job/pipelinePython-green/`
+
+### Testing Blue-Green Deployments
+* You can either commit in one of the blue or green branches. 
+* * Log in to `149.165.170.230` IU or `129.114.16.176` (Please mail us your public key)
+* * Execute this command `kubectl describe services` and see the colour in Annotations for that particular service.
+* You also log in to `149.165.170.230` IU or `129.114.16.176` 
+* * run `sh execute_node-blue.sh` or `sh execute_node-green.sh` and check the service annotation for `ui-node`.
+* * run `sh  execute_authenticate_blue.sh` or ` execute_authenticate_green.sh` and check the service annotation for `node-server` and `airport-server`.
+* * run `execute_search_green.sh` or `execute_search-blue.sh` and check the service annotation for `search-server`.
+* * run `execute_display-blue.sh` or `execute_display-green.sh` and check the service annotation for `display-server`
 
 ## Test for services
 * Authentication service [Click here](http://149.165.171.47:30015/)
