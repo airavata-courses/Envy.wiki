@@ -6,4 +6,4 @@ An End to End transport booking platform
 ![Architecture diagram](https://github.com/airavata-courses/Envy/blob/master/architecture.png)
 
 ## Architecture diagram (updated)
-![](https://github.com/airavata-courses/Envy/blob/master/Architecture%20(2).png)
+![](https://github.com/airavata-courses/Envy/blob/master/Architecture%20(4).png)
