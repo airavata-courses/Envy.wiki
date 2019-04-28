@@ -43,13 +43,13 @@
 
 ### Testing Blue-Green Deployments
 * You can either commit in one of the blue or green branches. 
-* * Log in to `149.165.170.230` IU or `129.114.16.176` (Please mail us your public key)
+* * Log in to `149.165.170.230` (IU) and `129.114.16.176` (TACC) (Please mail us your public key)
 * * Execute this command `kubectl describe services` and see the colour in Annotations for that particular service.
-* You can also log in to `149.165.170.230` and `129.114.16.176` . Please execute the below shell scripts in both the vm's.
+* You can also log in to `149.165.170.230` (IU) and `129.114.16.176`(TACC) . Please execute the below shell scripts in both the vm's.
 * * run `sh execute_node-blue.sh` or `sh execute_node-green.sh` and check the service annotation for `ui-node`.
-* * run `sh  execute_authenticate_blue.sh` or ` execute_authenticate_green.sh` and check the service annotation for `node-server` and `airport-server`.
-* * run `execute_search_green.sh` or `execute_search-blue.sh` and check the service annotation for `search-server`.
-* * run `execute_display-blue.sh` or `execute_display-green.sh` and check the service annotation for `display-server`
+* * run `sh  execute_authenticate_blue.sh` or `sh execute_authenticate_green.sh` and check the service annotation for `node-server` and `airport-server`.
+* * run `sh execute_search_green.sh` or `sh execute_search-blue.sh` and check the service annotation for `search-server`.
+* * run `sh execute_display-blue.sh` or `sh execute_display-green.sh` and check the service annotation for `display-server`
 
 ## Test for services
 * Authentication service [Click here](http://149.165.171.47:30015/)
