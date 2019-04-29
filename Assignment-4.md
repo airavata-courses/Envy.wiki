@@ -13,7 +13,7 @@
 ## Tasks Accomplished
 * OpenID Connect for Authentication.
 * Deployed all services across IU and TACC data centres. 
-* Used HA-Proxy on IU and TACC.
+* Used HA-Proxy on IU on a different network.
 * Setup Blue-Green deployment on Kubernetes for IU and TACC.
 * Setup CI/CD to build and deploy Blue-Green Branches for each microservice.
 
@@ -25,8 +25,8 @@
 * * HA-Proxy Stats `http://149.165.171.47/haproxy?stats`
 ### Blue-Green 
 * Each microservice has its own Blue deployment and Green deployment yaml file. 
-* Our Kubernetes cluster consists of 6 pods for each microservice i.e. 3 green pods and 3 blue pods. 
-* We have set up Jenkins pipeline for each variant i.e. blue and green of the microservices. 
+* Our Kubernetes cluster consists of 8 pods for each microservice i.e. 4 green pods and 4 blue pods. 
+* We have set up Jenkins pipeline for each variant i.e. blue and green of the microservices on IU and reused the Pipeline for TACC deployments. 
 * The Jenkins pipeline will build and deploy whenever a new commit is pushed to any of the branches. Whenever a commit is made Jenkins will apply the latest deployment on the kubernetes master.
 * UI
 * * Blue Jenkins URL `http://149.165.168.73:8080/job/pipeline2-blue/`
@@ -61,3 +61,4 @@
 * Cors issue when added HA-Proxy to the architecture.
 * Manage session in React.
 * Issue faced when 2 similar UI instance pods have different docker image version which produces weird UI complications.
+* Issues faced initially while calling node service(nearest airport) through Java.
